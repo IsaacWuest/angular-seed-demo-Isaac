@@ -41,6 +41,12 @@
   },
   "overrides": {
     "uuid": "3.3.3",
+    "braces@>=2.3.0 <=2.3.2": "npm:@neverendingsupport/braces@2.3.2-braces-2.3.4",
+    "braces@>=3.0.0 <=3.0.3": "npm:@neverendingsupport/braces@3.0.3-braces-3.0.5",
+    "fsevents@>=1.2.0 <=1.2.13": "npm:@neverendingsupport/fsevents@1.2.13-fsevents-1.2.14",
+    "inflight": "npm:@neverendingsupport/inflight@1.0.6-inflight-1.0.7",
+    "micromatch@>=3.1.0 <=3.1.10": "npm:@neverendingsupport/micromatch@3.1.10-micromatch-3.1.12",
+    "rimraf@>=3.0.0 <=3.0.2": "npm:@neverendingsupport/rimraf@3.0.2-rimraf-3.0.3",
     "statuses@>=2.0.0 <=2.0.2": "npm:@neverendingsupport/statuses@2.0.2-statuses-2.0.3"
   }
 }
